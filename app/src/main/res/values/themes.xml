@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Firstactivity" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryDark">@color/purple_700</item>
+        <item name="colorAccent">@color/teal_200</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">?attr/colorPrimaryDark</item>
+
+        <!-- Window background -->
+        <item name="android:windowBackground">@color/white</item>
+
+        <!-- Text colors -->
+        <item name="android:textColorPrimary">@color/black</item>
+        <item name="android:textColorSecondary">@color/gray_600</item>
+
+        <!-- Button styles -->
+        <item name="materialButtonStyle">@style/Widget.Firstactivity.Button</item>
+        <item name="borderlessButtonStyle">@style/Widget.Firstactivity.Button.TextButton</item>
+
+        <!-- EditText style -->
+        <item name="editTextStyle">@style/Widget.Firstactivity.EditText</item>
+
+        <!-- CardView style -->
+        <item name="cardViewStyle">@style/Widget.Firstactivity.CardView</item>
+    </style>
+
+    <!-- Main theme -->
+    <style name="Theme.Firstactivity" parent="Base.Theme.Firstactivity" />
+
+    <!-- ========== Component Styles ========== -->
+
+    <!-- Button Styles -->
+    <style name="Widget.Firstactivity.Button" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">?attr/colorPrimary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingRight">12dp</item>
+        <item name="android:paddingBottom">6dp</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+
+    <style name="Widget.Firstactivity.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">?attr/colorPrimary</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <style name="Widget.Firstactivity.Button.TextButton" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="rippleColor">@color/purple_alpha_20</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingRight">12dp</item>
+        <item name="android:paddingBottom">6dp</item>
+    </style>
+
+    <!-- EditText Styles -->
+    <style name="Widget.Firstactivity.EditText" parent="Widget.MaterialComponents.TextInputEditText.OutlinedBox">
+        <item name="boxStrokeColor">?attr/colorPrimary</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxCornerRadiusTopStart">4dp</item>
+        <item name="boxCornerRadiusTopEnd">4dp</item>
+        <item name="boxCornerRadiusBottomEnd">4dp</item>
+        <item name="boxCornerRadiusBottomStart">4dp</item>
+        <item name="android:textColorHint">@color/gray_500</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingRight">12dp</item>
+        <item name="android:paddingBottom">6dp</item>
+    </style>
+
+    <!-- CardView -->
+    <style name="Widget.Firstactivity.CardView" parent="CardView">
+        <item name="cardBackgroundColor">@color/white</item>
+        <item name="cardCornerRadius">8dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardUseCompatPadding">true</item>
+    </style>
+
+    <!-- ========== Dialog Theme ========== -->
+
+    <style name="Theme.Firstactivity.Dialog" parent="ThemeOverlay.MaterialComponents.Dialog">
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:windowMinWidthMajor">@android:dimen/dialog_min_width_major</item>
+        <item name="android:windowMinWidthMinor">@android:dimen/dialog_min_width_minor</item>
+        <item name="buttonBarButtonStyle">@style/Widget.Firstactivity.Button.TextButton</item>
+    </style>
+
+    <!-- AlertDialog theme -->
+    <style name="Theme.Firstactivity.AlertDialog" parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+        <item name="android:background">@color/white</item>
+        <item name="buttonBarButtonStyle">@style/Widget.Firstactivity.Button.TextButton</item>
+    </style>
+</resources>

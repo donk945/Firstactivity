@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Firstactivity</string>
+    <string name="weapon_image">武器图片</string>
+</resources>
